@@ -1,0 +1,116 @@
+{
+  "fly_agaric": {
+    "idle": [
+      "assets/frames/fly_agaric_walk_0.png"
+    ],
+    "walk": [
+      "assets/frames/fly_agaric_walk_0.png",
+      "assets/frames/fly_agaric_walk_1.png",
+      "assets/frames/fly_agaric_walk_2.png",
+      "assets/frames/fly_agaric_walk_3.png"
+    ],
+    "attack": [
+      "assets/frames/fly_agaric_attack_0.png",
+      "assets/frames/fly_agaric_attack_1.png",
+      "assets/frames/fly_agaric_attack_2.png",
+      "assets/frames/fly_agaric_attack_3.png"
+    ],
+    "hit": [],
+    "death": []
+  },
+  "porcini": {
+    "idle": [
+      "assets/frames/porcini_walk_0.png"
+    ],
+    "walk": [
+      "assets/frames/porcini_walk_0.png",
+      "assets/frames/porcini_walk_1.png",
+      "assets/frames/porcini_walk_2.png",
+      "assets/frames/porcini_walk_3.png"
+    ],
+    "attack": [
+      "assets/frames/porcini_attack_0.png",
+      "assets/frames/porcini_attack_1.png",
+      "assets/frames/porcini_attack_2.png",
+      "assets/frames/porcini_attack_3.png"
+    ],
+    "hit": [],
+    "death": []
+  },
+  "purple": {
+    "idle": [
+      "assets/frames/purple_walk_0.png"
+    ],
+    "walk": [
+      "assets/frames/purple_walk_0.png",
+      "assets/frames/purple_walk_1.png",
+      "assets/frames/purple_walk_2.png",
+      "assets/frames/purple_walk_3.png"
+    ],
+    "attack": [
+      "assets/frames/purple_attack_0.png",
+      "assets/frames/purple_attack_1.png",
+      "assets/frames/purple_attack_2.png",
+      "assets/frames/purple_attack_3.png"
+    ],
+    "hit": [],
+    "death": []
+  },
+  "chanterelle": {
+    "idle": [
+      "assets/frames/chanterelle_walk_0.png"
+    ],
+    "walk": [
+      "assets/frames/chanterelle_walk_0.png",
+      "assets/frames/chanterelle_walk_1.png",
+      "assets/frames/chanterelle_walk_2.png",
+      "assets/frames/chanterelle_walk_3.png"
+    ],
+    "attack": [
+      "assets/frames/chanterelle_attack_0.png",
+      "assets/frames/chanterelle_attack_1.png",
+      "assets/frames/chanterelle_attack_2.png",
+      "assets/frames/chanterelle_attack_3.png"
+    ],
+    "hit": [],
+    "death": []
+  },
+  "trio": {
+    "idle": [
+      "assets/frames/trio_walk_0.png"
+    ],
+    "walk": [
+      "assets/frames/trio_walk_0.png",
+      "assets/frames/trio_walk_1.png",
+      "assets/frames/trio_walk_2.png",
+      "assets/frames/trio_walk_3.png"
+    ],
+    "attack": [
+      "assets/frames/trio_attack_0.png",
+      "assets/frames/trio_attack_1.png",
+      "assets/frames/trio_attack_2.png",
+      "assets/frames/trio_attack_3.png"
+    ],
+    "hit": [],
+    "death": []
+  },
+  "warrior": {
+    "idle": [
+      "assets/frames/warrior_walk_0.png"
+    ],
+    "walk": [
+      "assets/frames/warrior_walk_0.png",
+      "assets/frames/warrior_walk_1.png",
+      "assets/frames/warrior_walk_2.png",
+      "assets/frames/warrior_walk_3.png"
+    ],
+    "attack": [
+      "assets/frames/warrior_attack_0.png",
+      "assets/frames/warrior_attack_1.png",
+      "assets/frames/warrior_attack_2.png",
+      "assets/frames/warrior_attack_3.png"
+    ],
+    "hit": [],
+    "death": []
+  }
+}

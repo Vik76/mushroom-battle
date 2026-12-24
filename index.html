@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Битва грибов</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="hud">
+      <div class="hud-group">
+        <div class="hud-pill spore-pill" title="Споры">
+          <span class="pill-icon">✨</span>
+          <span id="spore-count">60</span>
+          <span class="pill-sub" id="spore-max">/180</span>
+        </div>
+        <div class="hud-pill level-pill" id="level-label">Уровень 1</div>
+      </div>
+
+      <div class="hp-bars">
+        <div class="base-hp player-hp">
+          <span class="hp-title">Твой пень</span>
+          <div class="hp-track"><div class="hp-fill" id="player-hp-fill"></div></div>
+          <span class="hp-num" id="player-hp-text">500</span>
+        </div>
+        <div class="vs-badge">VS</div>
+        <div class="base-hp enemy-hp">
+          <span class="hp-title">Вражья кора</span>
+          <div class="hp-track"><div class="hp-fill" id="enemy-hp-fill"></div></div>
+          <span class="hp-num" id="enemy-hp-text">500</span>
+        </div>
+      </div>
+
+      <div class="hud-group hud-actions">
+        <button id="btn-sound" class="icon-btn" title="Звук">🔊</button>
+        <button id="btn-pause" class="icon-btn" title="Пауза">⏸</button>
+      </div>
+    </header>
+
+    <main id="stage-wrap">
+      <canvas id="game-canvas"></canvas>
+
+      <!-- Стартовый экран -->
+      <div id="overlay-start" class="overlay active">
+        <div class="modal">
+          <div class="modal-heroes">
+            <img src="assets/fly_agaric.png" alt="Мухомор" />
+            <img src="assets/warrior.png" alt="Гриб-воин" />
+            <img src="assets/purple.png" alt="Фиолетовый гриб" />
+          </div>
+          <h1>Битва грибов</h1>
+          <p class="subtitle">Стенка на стенку в волшебном лесу. Собирай споры, призывай отряд и разрушь вражью кору!</p>
+          <div class="level-select">
+            <button class="lvl-btn active" data-level="1">1. Поляна</button>
+            <button class="lvl-btn" data-level="2">2. Чаща</button>
+            <button class="lvl-btn" data-level="3">3. Глухомань</button>
+          </div>
+          <button id="btn-start" class="primary-btn">В бой!</button>
+          <p class="hint">Клавиши <b>1–6</b> — призыв грибов • <b>Пробел</b> — Споровый ливень</p>
+        </div>
+      </div>
+
+      <!-- Пауза -->
+      <div id="overlay-pause" class="overlay">
+        <div class="modal small">
+          <h2>Пауза</h2>
+          <button id="btn-resume" class="primary-btn">Продолжить</button>
+          <button id="btn-restart-pause" class="secondary-btn">Начать заново</button>
+        </div>
+      </div>
+
+      <!-- Конец игры -->
+      <div id="overlay-end" class="overlay">
+        <div class="modal small">
+          <h2 id="end-title">Победа!</h2>
+          <p id="end-desc" class="subtitle"></p>
+          <div class="end-stats" id="end-stats"></div>
+          <div class="end-buttons">
+            <button id="btn-next-level" class="primary-btn">Следующий уровень</button>
+            <button id="btn-restart" class="secondary-btn">Сыграть ещё</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer id="controls">
+      <div id="unit-bar"></div>
+      <div id="ability-bar">
+        <button id="btn-upgrade" class="ability-btn upgrade-btn" title="Увеличивает скорость роста спор и их максимум">
+          <span class="ab-icon">🍄</span>
+          <span class="ab-name">Грибница</span>
+          <span class="ab-meta" id="upgrade-meta">Ур. 1 • 75</span>
+        </button>
+        <button id="btn-rain" class="ability-btn rain-btn" title="Споровый ливень (Пробел)">
+          <span class="ab-icon">🟣</span>
+          <span class="ab-name">Ливень</span>
+          <span class="ab-meta" id="rain-meta">Готово</span>
+          <div class="cd-overlay" id="rain-cd"></div>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
