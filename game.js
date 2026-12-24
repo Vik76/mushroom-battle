@@ -26,6 +26,7 @@
   const btnNextLevel = document.getElementById('btn-next-level');
   const btnSound = document.getElementById('btn-sound');
   const btnPause = document.getElementById('btn-pause');
+  const btnFullscreen = document.getElementById('btn-fullscreen');
 
   // Web Audio sound synthesizer
   let soundEnabled = true;
@@ -946,6 +947,20 @@
     soundEnabled = !soundEnabled;
     btnSound.textContent = soundEnabled ? '🔊' : '🔇';
   });
+
+  if (btnFullscreen) {
+    btnFullscreen.addEventListener('click', () => {
+      const el = document.documentElement;
+      const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+      if (!fsEl) {
+        if (el.requestFullscreen) el.requestFullscreen().catch(() => {});
+        else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+      } else {
+        if (document.exitFullscreen) document.exitFullscreen().catch(() => {});
+        else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+      }
+    });
+  }
 
   btnPause.addEventListener('click', () => {
     if (mode === 'playing') {
