@@ -930,6 +930,13 @@
 
   document.getElementById('btn-start').addEventListener('click', () => {
     ensureAudio();
+    const isMobile = window.matchMedia('(max-width: 900px) and (pointer: coarse)').matches;
+    const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+    if (isMobile && !fsEl) {
+      const el = document.documentElement;
+      if (el.requestFullscreen) el.requestFullscreen().catch(() => {});
+      else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+    }
     startGame(selectedLevel);
   });
 
